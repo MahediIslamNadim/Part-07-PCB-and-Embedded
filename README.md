@@ -1,6 +1,6 @@
 # Part 07: PCB & Embedded Systems (Zero to Mastery)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `Microcontroller`, `GPIO`, `PWM`, `UART/I2C/SPI`, `PCB Design (KiCad)`, `ADC & Interrupts`, `Deep Sleep & OTA`, `FreeRTOS`, `Logic Analyzer & Oscilloscope`, `Gerber Files, DFM, EMI/EMC & ESP Antenna Design`, `CAN Bus, RS-485, LoRa & ESP-NOW`, `ESP Memory Map, Bootloader, Secure Boot & Battery Power Budgeting`, এবং `4-Layer PCB Design, Differential Pairs & Impedance Matching` শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `Microcontroller`, `GPIO`, `PWM`, `UART/I2C/SPI`, `PCB Design (KiCad)`, `ADC & Interrupts`, `Deep Sleep & OTA`, `FreeRTOS`, `Logic Analyzer & Oscilloscope`, `Gerber Files, DFM, EMI/EMC & ESP Antenna Design`, `CAN Bus, RS-485, LoRa & ESP-NOW`, `ESP Memory Map, Bootloader, Secure Boot & Battery Power Budgeting`, `4-Layer PCB Design, Differential Pairs & Impedance Matching`, এবং `DMA, Bare-Metal Registers & Hardware Acceleration` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -15,3 +15,4 @@
 - **Lesson 09:** [CAN Bus, RS-485, LoRa ও ESP-NOW — কিলোমিটার দূরে ও নয়েজভর্তি ফ্যাক্টরিতে নিখুঁত ডাটা পাঠানো](10-wireless-and-industrial-buses/lesson-09-can-bus-rs485-lora-and-esp-now-long-range-embedded.md) | [অডিও স্ক্রিপ্ট](10-wireless-and-industrial-buses/lesson-09-audio-script.txt)
 - **Lesson 10:** [ESP Memory Map (Flash, SRAM, NVS), Bootloader, Secure Boot ও Battery Power Budgeting](11-bootloader-flash-and-secure-firmware/lesson-10-esp-memory-map-bootloader-secure-boot-and-power-budgeting.md) | [অডিও স্ক্রিপ্ট](11-bootloader-flash-and-secure-firmware/lesson-10-audio-script.txt)
 - **Lesson 11:** [4-Layer PCB Design, High-Speed Differential Pairs (USB/SPI) ও Impedance Matching — ইন্ডাস্ট্রিয়াল-গ্রেড ESP ও হাই-স্পিড মাদারবোর্ড ডিজাইনের বিজ্ঞান](12-high-speed-4layer-pcb-design/lesson-11-4layer-pcb-stackup-differential-pairs-and-impedance-matching.md) | [অডিও স্ক্রিপ্ট](12-high-speed-4layer-pcb-design/lesson-11-audio-script.txt)
+- **Lesson 12:** [DMA, Bare-Metal Registers ও Hardware Acceleration — CPU-কে ব্যস্ত না রেখে ESP কীভাবে আল্ট্রা-ফাস্ট ডেটা সরায়?](13-dma-bare-metal-registers-and-hardware-acceleration/lesson-12-dma-bare-metal-registers-and-esp-hardware-acceleration.md) | [অডিও স্ক্রিপ্ট](13-dma-bare-metal-registers-and-hardware-acceleration/lesson-12-audio-script.txt)
