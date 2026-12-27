@@ -1,6 +1,6 @@
 # Part 07: PCB & Embedded Systems (Zero to Mastery)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `Microcontroller`, `GPIO`, `PWM`, `UART/I2C/SPI`, `PCB Design (KiCad)`, `ADC & Interrupts`, `Deep Sleep & OTA`, `FreeRTOS`, `Logic Analyzer & Oscilloscope`, `Gerber Files, DFM, EMI/EMC & ESP Antenna Design`, এবং `CAN Bus, RS-485, LoRa & ESP-NOW` শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `Microcontroller`, `GPIO`, `PWM`, `UART/I2C/SPI`, `PCB Design (KiCad)`, `ADC & Interrupts`, `Deep Sleep & OTA`, `FreeRTOS`, `Logic Analyzer & Oscilloscope`, `Gerber Files, DFM, EMI/EMC & ESP Antenna Design`, `CAN Bus, RS-485, LoRa & ESP-NOW`, এবং `ESP Memory Map, Bootloader, Secure Boot & Battery Power Budgeting` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -13,3 +13,4 @@
 - **Lesson 07:** [Logic Analyzer, Oscilloscope ও Serial Debugging](08-debugging-and-hardware-testing/lesson-07-logic-analyzer-oscilloscope-serial-debugging-on-esp.md) | [অডিও স্ক্রিপ্ট](08-debugging-and-hardware-testing/lesson-07-audio-script.txt)
 - **Lesson 08:** [PCB থেকে ফ্যাক্টরি — Gerber Files, DFM, EMI/EMC ও ESP Antenna Keep-Out](09-pcb-manufacturing-and-emc/lesson-08-pcb-gerber-files-dfm-emi-emc-and-esp-antenna-design.md) | [অডিও স্ক্রিপ্ট](09-pcb-manufacturing-and-emc/lesson-08-audio-script.txt)
 - **Lesson 09:** [CAN Bus, RS-485, LoRa ও ESP-NOW — কিলোমিটার দূরে ও নয়েজভর্তি ফ্যাক্টরিতে নিখুঁত ডাটা পাঠানো](10-wireless-and-industrial-buses/lesson-09-can-bus-rs485-lora-and-esp-now-long-range-embedded.md) | [অডিও স্ক্রিপ্ট](10-wireless-and-industrial-buses/lesson-09-audio-script.txt)
+- **Lesson 10:** [ESP Memory Map (Flash, SRAM, NVS), Bootloader, Secure Boot ও Battery Power Budgeting](11-bootloader-flash-and-secure-firmware/lesson-10-esp-memory-map-bootloader-secure-boot-and-power-budgeting.md) | [অডিও স্ক্রিপ্ট](11-bootloader-flash-and-secure-firmware/lesson-10-audio-script.txt)
